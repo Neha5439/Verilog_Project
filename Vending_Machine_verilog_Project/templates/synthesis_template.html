@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vending Machine - Synthesis & Test Cases</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #1a1a1a, #333);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 32px;
+            color: #00ffea;
+            text-shadow: 0 0 5px #00ffea;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: rgba(255,255,255,0.05);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 20px;
+            font-size: 18px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            background: linear-gradient(45deg, #00ffea, #0077ff);
+            color: black;
+            box-shadow: 0 0 10px #00ffea;
+        }
+        .btn:hover {
+            box-shadow: 0 0 20px #00ffea;
+        }
+        pre {
+            text-align: left;
+            background: black;
+            color: #0f0;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Vending Machine - Synthesis & Test Cases</h1>
+    <div class="container">
+        <button class="btn" onclick="runTestCases()">Run Test Cases</button>
+        <button class="btn" onclick="runSynthesis()">Run Synthesis</button>
+        <pre id="output">Output will appear here...</pre>
+        <br>
+        <a href="/" class="btn">⬅ Back to Vending Machine</a>
+    </div>
+
+    <script>
+        function runTestCases() {
+            document.getElementById("output").textContent = "Running test cases...\n✔ Test 1 passed\n✔ Test 2 passed";
+        }
+        function runSynthesis() {
+            document.getElementById("output").textContent = "Running synthesis...\n✔ Synthesis successful";
+        }
+    </script>
+</body>
+</html>

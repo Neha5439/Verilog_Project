@@ -1,0 +1,5 @@
+ProductCode=4
+MoneyIn=12
+Dispense=1
+Change=7
+OutOfStock=0
